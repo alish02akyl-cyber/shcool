@@ -1,0 +1,470 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.fonbg {
+  position: relative;
+}
+.foto {
+  width: 1440px;
+  height: 743px;
+}
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(36, 53, 161, 1);
+}
+.header {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.dropdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+  span {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    text-align: center;
+
+    color: white;
+  }
+}
+#hero {
+  position: relative;
+  background: url(img/Vector.png) no-repeat center/cover;
+  min-height: auto;
+  margin-bottom: 100px;
+}
+
+.heronav {
+  position: absolute;
+  top: 0;
+
+  display: flex;
+  align-items: center;
+  div {
+    margin-bottom: 50px;
+  }
+  h1 {
+    width: 721px;
+    height: 160px;
+    opacity: 1;
+    top: 213px;
+    left: 136px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 80px;
+    letter-spacing: 0.2px;
+
+    color: rgba(255, 255, 255, 1);
+    margin-top: 20px;
+  }
+  p {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.2px;
+    color: rgba(255, 255, 255, 1);
+    margin: 40px 0;
+  }
+  .girl {
+    opacity: 1;
+    margin-top: 80px;
+  }
+}
+.border {
+  margin: 100px 0;
+  width: 983px;
+  height: 0px;
+  opacity: 1;
+  top: 831px;
+  margin-left: 168px;
+  border: 5px;
+
+  p {
+    border: 5px solid rgba(17, 0, 217, 1);
+  }
+}
+.info {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+
+.fff {
+  margin-top: 40px;
+  margin-left: 40px;
+}
+.infoto2 {
+  position: absolute;
+  top: 0;
+}
+.school {
+  text-align: center;
+  margin-right: 140px;
+  h3 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+  }
+  p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    margin-bottom: 10px;
+    margin-right: 50px;
+    margin-top: 20px;
+  }
+  h1 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0.2px;
+    color: rgba(17, 0, 217, 1);
+    margin-bottom: 30px;
+    margin-right: 130px;
+  }
+}
+.spant {
+  display: flex;
+  p {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: rgba(37, 43, 66, 1);
+  }
+}
+#textse {
+  display: flex;
+  align-self: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 100px;
+  .textse {
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  p {
+    font-family: Montserrat;
+    font-weight: 1000px;
+    font-style: Regular;
+    font-size: 26px;
+    line-height: 160%;
+    letter-spacing: 0.2px;
+    margin-bottom: 40px;
+    color: rgba(0, 0, 0, 1);
+  }
+  button {
+    width: 257px;
+    height: 55px;
+    opacity: 1;
+    top: 1606px;
+    left: 591px;
+    border-radius: 16px;
+    color: rgba(17, 0, 217, 1);
+    border-color: rgba(17, 0, 217, 1);
+    background-color: white;
+  }
+}
+.card {
+  h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-bottom: 50px;
+  }
+  span {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 40px;
+  }
+}
+.cardfoto {
+  h5 {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+  }
+  p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+  }
+}
+.cardtext {
+  margin: 100px 0;
+  h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-bottom: 30px;
+  }
+  p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+  }
+}
+.cardfoto {
+  margin-bottom: 100px;
+  h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin: 60px 0;
+  }
+}
+.cardfotorel {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+.maptext {
+  margin-top: 20px;
+  img {
+    width: 15.500001907348633px;
+    height: 18.499996185302734px;
+    margin-top: 35px;
+  }
+  h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-bottom: 60px;
+  }
+  span {
+    display: flex;
+    margin-top: 50px;
+
+    a {
+      width: 220px;
+      height: 24px;
+      opacity: 1;
+      top: 3362px;
+      left: 171px;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 22px;
+      line-height: 24px;
+      letter-spacing: 0.2px;
+      margin-left: 20px;
+      text-decoration: none;
+      color: rgba(37, 43, 66, 1);
+    }
+  }
+}
+.maptext4 {
+  display: flex;
+  margin-top: 20px;
+  margin-top: 50px;
+
+  .icon2 {
+    width: 15.500001907348633px;
+    height: 18.499996185302734px;
+  }
+  span {
+    p {
+      margin-left: 20px;
+      font-family: Montserrat;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 19px;
+      line-height: 113.99999999999999%;
+      letter-spacing: 0%;
+    }
+  }
+}
+.rrur {
+  margin-top: 80px;
+}
+.mapor {
+  display: flex;
+  justify-content: space-between;
+}
+#fotofooter {
+  position: relative;
+  background: url(img/fotofooter.png) no-repeat center/cover;
+}
+.fotofooter {
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-between;
+}
+.rr {
+  .fotofooter {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.group22 {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  justify-content: space-between;
+  margin-top: 70px;
+  margin-left: 60px;
+  gap: 1000px;
+}
+
+a {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 22px;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  margin-left: 0px;
+  text-decoration: none;
+  color: rgb(247, 248, 253);
+  margin-top: 30px;
+}
+
+.group2 {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  margin-top: 70px;
+  margin-left: 600px;
+
+  a {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 22px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    margin-left: 100px;
+    text-decoration: none;
+    color: rgb(247, 248, 253);
+    margin-top: 30px;
+  }
+}
+.group21 {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  margin-top: 70px;
+  margin-left: 1150px;
+
+  h1 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 22px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    margin-left: 75px;
+    text-decoration: none;
+    color: rgb(247, 248, 253);
+    margin-top: 30px;
+  }
+  span {
+    gap: 30px;
+    margin-top: 20px;
+    .inta {
+      margin-left: 20px;
+    }
+  }
+}
+.pp {
+  position: absolute;
+  bottom: 0;
+  p {
+    position: absolute;
+    bottom: 0;
+    width: 1200.0000000000043px;
+    height: 0px;
+    margin-top: 204px;
+    margin-left: 100px;
+    border-width: 1px;
+    border: 1px solid rgb(247, 243, 243);
+    margin-bottom: 40px;
+  }
+}
+.footer {
+  background: rgba(36, 53, 161, 1);
+  height: 118px;
+  display: flex;
+  align-items: center;
+  gap: 1000px;
+  h1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 13px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    text-align: right;
+    color: white;
+    margin-left: 50px;
+  }
+}
